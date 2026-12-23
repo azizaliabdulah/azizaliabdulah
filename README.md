@@ -6,7 +6,7 @@ I turn business needs into clear requirements that a team can build and test. I 
 
 <p dir="rtl">عبدالعزيز الأحمري، محلل أعمال من جدة. أفهم الاحتياج وأحوله إلى متطلبات واضحة يمكن تنفيذها واختبارها.</p>
 
-[![Email](https://img.shields.io/badge/Email-1F3A68?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aziz.ali.909.88@gmail.com)
+[![Email](https://img.shields.io/badge/Email-1F3A68?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aziz.ali.909.88@gmail.com) [![LinkedIn](https://img.shields.io/badge/LinkedIn-1F3A68?style=for-the-badge)](https://www.linkedin.com/in/abdulaziz-alahmari-048994299)
 
 ---
 
